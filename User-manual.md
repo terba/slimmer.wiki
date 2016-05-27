@@ -8,30 +8,27 @@ Slimmer can handle 5 different keyboard events (keys). These can originate from 
 
 Each button can generate 2 events: a **normal press** and a **long press**.
 
-## Screens
-You can see the following screens in Slimmer:
-
-### Now playing screen
+## Now playing screen
 This is the default screen. It shows the status of the player and the details of the current track in the playing queue. You will always get back to this screen automatically (in case of inactivity).
 
 Available functions:
 * **BACK** = Play previous track in the queue
 * **FORWARD** = Play next track in the queue
-* **LEFT** & **RIGHT** = Show volume screen (if not fixed)
+* **LEFT** & **RIGHT** = Show volume screen (`--fixedvolume` disables this)
 * **SELECT** = Show menu screen
 * **long SELECT** = Pause/Play
 
-### Volume screen
+## Volume screen
 
 This screen shows a percent bar showing the current volume of the player.
 
 Available functions:
 * **LEFT** & **RIGHT** = Change the volume
 
-### Menu screen
+## Menu screen
 
 This screen shows the multi-level menu of the player. The menu can be navigated with the following actions:
-* **BACK** = Go back one level in the menu
+* **BACK** = Go back one level in the menu or back to _Now Playing screen_ if used in the main menu
 * **long BACK** = Go back to the main menu
 * **LEFT** & **RIGHT** = Select an item
 * **SELECT** = Enter selected item
@@ -46,6 +43,6 @@ If you are in the _Playing queue_ menu:
 
 You can clear the playing queue with a **long SELECT** while _Playing Queue_ is selected in the main menu.
 
-### Error screen
+## Error screen
 
 If there is a permanent error, this screen shows up automatically. You can't do anything until it disappears.
