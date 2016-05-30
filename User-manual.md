@@ -1,6 +1,8 @@
 ## User input
 
-Slimmer can handle 5 different keyboard events (keys). These can originate from different sources, but for this manual my setup will be assumed which uses _Pikeyd_ to translate GPIO input to keys:
+![Front](https://github.com/terba/slimmer/wiki/images/front.jpg)
+
+Slimmer can handle 5 different keyboard events (keys). These can originate from different sources, but for this manual my setup (on the picture above) will be assumed which uses _Pikeyd_ to translate GPIO input to keys:
 
 * momentary switch: **BACK**
 * a rotary encoder with a built-in momentary switch: **LEFT, RIGHT & SELECT**
@@ -9,6 +11,9 @@ Slimmer can handle 5 different keyboard events (keys). These can originate from 
 Each button can generate 2 events: a **normal press** and a **long press**.
 
 ## Now playing screen
+
+![Front](https://github.com/terba/slimmer/wiki/images/nowplaying.jpg)
+
 This is the default screen. It shows the status of the player and the details of the current track in the playing queue. You will always get back to this screen automatically (in case of inactivity).
 
 Available functions:
@@ -20,12 +25,18 @@ Available functions:
 
 ## Volume screen
 
+![Front](https://github.com/terba/slimmer/wiki/images/volume.jpg)
+
 This screen shows a percent bar showing the current volume of the player.
 
 Available functions:
 * **LEFT** & **RIGHT** = Change the volume
 
 ## Menu screen
+
+![Front](https://github.com/terba/slimmer/wiki/images/menumain.jpg)
+![Front](https://github.com/terba/slimmer/wiki/images/menulibrary.jpg)
+![Front](https://github.com/terba/slimmer/wiki/images/menuradio.jpg)
 
 This screen shows the multi-level menu of the player. The menu can be navigated with the following actions:
 * **BACK** = Go back one level in the menu or back to _Now Playing screen_ if used in the main menu
