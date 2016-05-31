@@ -2,11 +2,11 @@
 
 ![Front](https://github.com/terba/slimmer/wiki/images/front.jpg)
 
-Slimmer can handle 5 different keyboard events (keys). These can originate from different sources, but for this manual my setup (on the picture above) will be assumed which uses _Pikeyd_ to translate GPIO input to keys:
+Slimmer can handle 5 different keyboard events (keys). These can originate from different sources, but for this manual my setup (on the picture above) will be assumed which uses _Pikeyd_ to translate GPIO input to keyboard events:
 
-* momentary switch: **BACK**
-* a rotary encoder with a built-in momentary switch: **LEFT, RIGHT & SELECT**
-* momentary switch: **FORWARD**
+* momentary switch: **BACK** (KEY_BACKSPACE)
+* a rotary encoder with a built-in momentary switch: **LEFT, RIGHT & SELECT** (KEY_LEFT, KEY_RIGHT & KEY_ENTER)
+* momentary switch: **FORWARD** (KEY_SPACE)
 
 Each button can generate 2 events: a **normal press** and a **long press**.
 
