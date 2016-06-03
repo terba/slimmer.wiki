@@ -9,7 +9,7 @@
 * Player status display (Now Playing screen)
 * Volume management
 * Playing queue management
-* Music Library browsing by artists, albums, folders, and recently added albums
+* Music Library browsing by artists, albums, folders, recently added albums and favorites
 * Radio plugins are also supported
 
 Use the **links on the sidebar** to navigate this documentation.
