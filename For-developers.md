@@ -30,4 +30,4 @@ Of course controlling with a normal keyboard is a bit frustrating. Slimmer was d
 
 I modified Pikeyd found at [https://github.com/dozencrows/pikeyd/tree/rotary](https://github.com/dozencrows/pikeyd/tree/rotary). I made some code clean up and modified the timing of the main cycle reading GPIO. It eats a bit more CPU (~1.3% on a RPi A+) than the original code, but it does not misses fast rotary encoder events (when you rotate it fast). I will publish that code too later on.
 
-I also made an _udev.rule_ file for _pikeyd_ to seamlessly integrate it into the OS.
+I also made an **udev rule file** for _pikeyd_ to seamlessly integrate it into the OS.
