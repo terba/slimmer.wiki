@@ -27,7 +27,7 @@ Available functions:
 
 ![Front](https://github.com/terba/slimmer/wiki/images/volume.jpg)
 
-This screen shows a percent bar showing the current volume of the player.
+This screen shows a percent bar representing the current volume of the player.
 
 Available functions:
 * **LEFT** & **RIGHT** = Change the volume
