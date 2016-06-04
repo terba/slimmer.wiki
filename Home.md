@@ -1,6 +1,8 @@
 ### Welcome to the Slimmer wiki!
 
-![Front](https://github.com/terba/slimmer/wiki/images/front.jpg)
+![Now Playing](https://github.com/terba/slimmer/wiki/images/nowplaying.jpg)
+![Main menu](https://github.com/terba/slimmer/wiki/images/menumain.jpg)
+![Music Library menu](https://github.com/terba/slimmer/wiki/images/menulibrary.jpg)
 
 *Slimmer* is a user interface controller software for *Logitech Media Server*. Using *Slimmer* and other open source software and some hardware components you can build a high quality & low-cost network audio player with a slick user interface.
 
@@ -8,7 +10,8 @@
 
 * Player status display (Now Playing screen)
 * Volume management
-* Playing queue management
+* Pause/Play & Previous/Next track
+* Playing queue management (add, load, remove items)
 * Music Library browsing by artists, albums, folders, recently added albums and favorites
 * Radio plugins are also supported
 
