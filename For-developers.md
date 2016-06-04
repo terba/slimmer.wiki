@@ -12,9 +12,9 @@ The source code contains parts from the following libraries: _JsonCpp, libjson-r
 
 ### Resource requirements
 
-The size of the executable is under 300k if compiled with size optimization. CPU usage is under 1% on a RPi A+. The memory consumption a bit high, it's ~40MB, but more than the half of that space takes ICU's shared library which is used to translate LMS provided strings to the configurable single-byte encoding (to match your LCD's encoding). It can be lowered significantly by building a minimal ICU library.
+The size of the executable is under 300k if compiled with size optimization for _armv6_. CPU usage is under 1% on a RPi A+. The memory consumption is a bit high: it's ~40MB, but more than half of that space takes ICU's shared library, which is used to translate LMS provided strings to the configurable single-byte encoding (to match your LCD's encoding). It can be lowered significantly by building a minimal ICU library.
 
-It works flawlessly on a piCorePlayer image on a RPi A+, and there is plenty of room and power to run anything else beside Squeezelite, Slimmer, Pikeyd and LCDd.
+It works flawlessly on a piCorePlayer image on a RPi A+, and there is plenty of room and power to run anything else beside _squeezelite_, _slimmer_, _pikeyd_ and _LCDd_.
 
 ### Development environment
 
