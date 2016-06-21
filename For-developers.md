@@ -26,6 +26,9 @@ You can use your hw keyboard to control Slimmer. Just specify its device file on
 
 Of course controlling with a normal keyboard is a bit frustrating. Slimmer was designed with a rotary encoder in mind, to behave like the Squeezebox Boom. So you have to hit KEY_LEFT and KEY_RIGHT many times to have the same effect as rotating the encoder.
 
+You can find a script and an LCDd.conf I'm using on my development machine here:
+[https://github.com/terba/slimmer/tree/master/scripts](https://github.com/terba/slimmer/tree/master/scripts)
+
 ### Pikeyd
 
 I modified Pikeyd found at [https://github.com/dozencrows/pikeyd/tree/rotary](https://github.com/dozencrows/pikeyd/tree/rotary). I made some code clean up and modified the timing of the main cycle reading GPIO. It eats a bit more CPU (~1.3% on a RPi A+) than the original code, but it does not misses fast rotary encoder events (when you rotate it fast). I will publish that code too later on.
