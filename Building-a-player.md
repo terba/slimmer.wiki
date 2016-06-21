@@ -13,7 +13,7 @@ Using the following components you can build a high quality & low-cost network a
 
 ### Software components
 
-* [piCorePlayer 2.06+](https://sites.google.com/site/picoreplayer/home)
+* [piCorePlayer 2.06 or newer](https://sites.google.com/site/picoreplayer/home)
 * Pikeyd
 * LCDProc
 * Slimmer
