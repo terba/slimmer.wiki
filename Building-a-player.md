@@ -22,6 +22,10 @@ Using the following components you can build a high quality & low-cost network a
 
 First of all set up the piCorePlayer image on your Raspberry Pi. You can find its documentation [here](https://sites.google.com/site/picoreplayer/home/how-to-1).
 
-If it is working without any problems, you can follow the steps below to install Slimmer and create a user interface for the player.
+If it is working, you can follow the steps below to create a user interface for the player.
 
-1. 
+1. Connect the LCD to the pins of the Pi. You can find many good tutorials on the net on that topic. Be careful when connecting a 5V LCD!
+2. Log in to your Pi over ssh and do the following tasks:
+3. Download the latest Slimmer binary bundle:
+`wget .........`
+4. 
