@@ -27,20 +27,34 @@ It may be a good choice to resize the SD card partition using the piCorePlayer w
 If piCorePlayer is working on the Pi, you can follow the steps below to create a user interface for the player.
 
 1. Connect the LCD, the rotary encoder and the momentary switches to the pins of the Pi. You can find many good tutorials on the net on those topics. Be careful when connecting a 5V LCD!
+
 1. Turn on the Pi and log in over ssh with the _tc_ user.
+
 1. Download the latest Slimmer binary bundle: `cd /tmp && wget ..............`
+
 1. Extract it: `tar jxvf slimmer-bundle.tar.bz2`
+
 1. Copy the extracted files to the SD card: `cp slimmer-bundle/* /mnt/mmcblk0p2/tce/optional/`
+
 1. Download the required libraries: `tce-load -w curl icu`
+
 1. Install the bundle: `tce-load -i lcdproc-server pikeyd slimmer`
+
 1. Configure LCDd: `sudo vi /usr/local/etc/LCDd.conf` You can see my HD44780 config [here](...)
+
 1. Start LCDd. You should see the welcome text on the display: `sudo /usr/local/etc/init.d/lcdproc-server start`
+
 1. Configure Pikeyd: `sudo vi /usr/local/etc/pikeyd.conf` You can see my config [here](...)
+
 1. Start Pikeyd: `sudo /usr/local/etc/init.d/pikeyd start`
+
 1. Configure Slimmer. `sudo vi /usr/local/etc/slimmer.conf` My config is `OPTIONS="--lmshost 192.168.1.2 --lmsport 9002 --input /dev/pikeyd --volume 100 --encoding ISO-8859-2"` Execute `slimmer --help` to see the possible options.
+
 1. Start Slimmer: `sudo /usr/local/etc/init.d/slimmer start` Slimmer should be working now.
+
 1. Add the config files to the backup list:
-```
+
+ ```bash
 cat >> /opt/.filetool.lst << EOF
 usr/local/etc/pikeyd.conf
 usr/local/etc/LCDd.conf
@@ -48,7 +62,8 @@ usr/local/etc/slimmer.conf
 EOF
 ```
 1. Enable install at boot:
-```
+
+ ```bash
 cat >> /mnt/mmcblk0p2/tce/onboot.lst << EOF
 lcdproc-server.tcz
 pikeyd.tcz
@@ -56,7 +71,8 @@ slimmer.tcz
 EOF
 ```
 1. Enable start at boot:
-```
+
+ ```bash
 cat >> /opt/bootlocal.sh << EOF
 /usr/local/etc/init.d/lcdproc-server start
 /usr/local/etc/init.d/pikeyd start
@@ -64,4 +80,5 @@ cat >> /opt/bootlocal.sh << EOF
 EOF
 ```
 1. Save the config files: `sudo filetool.sh -b`
+
 1. Reboot: `sudo reboot` Do not turn the power off without rebooting after configuration changes!
