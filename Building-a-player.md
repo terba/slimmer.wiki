@@ -30,7 +30,7 @@ If piCorePlayer is working on the Pi, you can follow the steps below to create a
 
 1. Turn on the Pi and log in over ssh with the _tc_ user.
 
-1. Download the latest Slimmer binary bundle: `cd /tmp && wget ..............`
+1. Download the latest Slimmer binary bundle: `cd /tmp && wget https://github.com/terba/slimmer/releases/download/v1.0/slimmer-bundle.tar.bz2` Replace `1.0` with the [latest release number](https://github.com/terba/slimmer/releases/latest).
 
 1. Extract it: `tar jxvf slimmer-bundle.tar.bz2`
 
