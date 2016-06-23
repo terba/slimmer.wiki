@@ -40,11 +40,11 @@ If piCorePlayer is working on the Pi, you can follow the steps below to create a
 
 1. Install the bundle: `tce-load -i lcdproc-server pikeyd slimmer`
 
-1. Configure LCDd: `sudo vi /usr/local/etc/LCDd.conf` You can see my HD44780 config [here](https://raw.githubusercontent.com/wiki/terba/slimmer/configs/LCDd.conf)
+1. Configure LCDd: `sudo vi /usr/local/etc/LCDd.conf` See [my HD44780 config](https://raw.githubusercontent.com/wiki/terba/slimmer/configs/LCDd.conf).
 
 1. Start LCDd. You should see the welcome text on the display: `sudo /usr/local/etc/init.d/lcdproc-server start`
 
-1. Configure Pikeyd: `sudo vi /usr/local/etc/pikeyd.conf` You can see my config [here](https://raw.githubusercontent.com/wiki/terba/slimmer/configs/pikeyd.conf)
+1. Configure Pikeyd: `sudo vi /usr/local/etc/pikeyd.conf` See [my config](https://raw.githubusercontent.com/wiki/terba/slimmer/configs/pikeyd.conf).
 
 1. Start Pikeyd: `sudo /usr/local/etc/init.d/pikeyd start`
 
