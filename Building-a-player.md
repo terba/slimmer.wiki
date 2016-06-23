@@ -2,7 +2,7 @@ For using the player, you will need an installation of [Logitech Media Server](h
 
 Using the following components you can build a high quality & low-cost network audio player with a slick interface:
 
-### Hardware components
+## Hardware components
 
 * a Raspberry PI board with a power supply and SD card
 * a DAC (sound card)
@@ -11,14 +11,14 @@ Using the following components you can build a high quality & low-cost network a
 * two momentary switches
 * and some basic electronic components (one trimpot and some resistors)
 
-### Software components
+## Software components
 
 * [piCorePlayer 2.06 or newer](https://sites.google.com/site/picoreplayer/home)
 * Pikeyd
 * LCDProc
 * Slimmer
 
-### Setup
+## Setup
 
 First of all set up the piCorePlayer image on your Raspberry Pi. You can find its documentation [here](https://sites.google.com/site/picoreplayer/home/how-to-1).
 
@@ -82,3 +82,16 @@ EOF
 1. Save the config files: `sudo filetool.sh -b`
 
 1. Reboot: `sudo reboot` Do not turn the power off without rebooting after configuration changes!
+
+## Troubleshooting tips
+
+### Testing pikeyd and the connected encoder and buttons
+
+With _evtest_ you can monitor the generated keyboard events:
+
+```bash
+tce-load -iwl evtest
+evtest /dev/pikeyd
+```
+
+Slimmer watches only the following keys: KEY_BACKSPACE, KEY_LEFT, KEY_RIGHT, KEY_ENTER and KEY_SPACE.
