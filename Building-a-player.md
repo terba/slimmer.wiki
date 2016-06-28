@@ -6,7 +6,7 @@ Using the following components you can build a high quality & low-cost network a
 
 * a Raspberry PI board with a power supply and SD card
 * a DAC (sound card)
-* a standard 2004 LCD
+* a standard 2004 LCD (HD44780 compatible)
 * a rotary encoder with switch
 * two momentary switches
 * and some basic electronic components (one trimpot and some resistors)
@@ -20,7 +20,7 @@ Using the following components you can build a high quality & low-cost network a
 
 ## Setup
 
-First of all set up the piCorePlayer image on your Raspberry Pi. You can find its documentation [here](https://sites.google.com/site/picoreplayer/home/how-to-1).
+First of all set up the piCorePlayer image on your Raspberry Pi. You can find its documentation [here](https://sites.google.com/site/picoreplayer/home/how-to-1). Use piCorePlayer **2.06 or a newer version**!
 
 It may be a good choice to resize the SD card partition using the piCorePlayer web interface before installing Slimmer.
 
