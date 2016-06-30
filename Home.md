@@ -9,7 +9,7 @@
 
 ### Features
 
-* Player status display (Now Playing screen)
+* Player status display (Now Playing screen with scrolling text)
 * Volume management
 * Pause/Play & Previous/Next track
 * Playing queue management (add, load, remove items)
