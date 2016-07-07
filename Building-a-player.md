@@ -7,7 +7,7 @@ Using the following components you can build a high quality & low-cost network a
 * a Raspberry PI board with a power supply and SD card
 * a DAC (sound card)
 * a standard 2004 LCD (HD44780 compatible)
-* a rotary encoder with switch
+* an incremental rotary encoder with switch
 * two momentary switches
 * and some basic electronic components (one trimpot and some resistors)
 
