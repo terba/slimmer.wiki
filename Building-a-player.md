@@ -1,4 +1,4 @@
-For using the player, you will need an installation of [Logitech Media Server](http://wiki.slimdevices.com/index.php/Logitech_Media_Server) on your network. You can also install this on the player itself, but it is advisable to have a separate computer for that (a NAS for example).
+First of all, you will need an installation of [Logitech Media Server](http://wiki.slimdevices.com/index.php/Logitech_Media_Server) on your network. You can also install this on the player itself, but it is advisable to have a separate computer for that (a NAS for example).
 
 Using the following components you can build a high quality & low-cost network audio player with a slick interface:
 
