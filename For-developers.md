@@ -24,7 +24,7 @@ You even do not need a player (ex. Squeezelite) installed on your development ma
 
 You can use your hw keyboard to control Slimmer. Just specify its device file on the command line with the `--input` option. Make sure, that the OS user running Slimmer has read permission on that device file.
 
-Of course controlling with a normal keyboard is a bit frustrating. Slimmer was designed with a rotary encoder in mind, to behave like the Squeezebox Boom. So you have to hit KEY_LEFT and KEY_RIGHT many times to have the same effect as rotating the encoder.
+Of course controlling with a normal keyboard is a bit frustrating. Slimmer was designed with a rotary encoder in mind, to behave like the Squeezebox Boom. So you have to hit KEY_LEFT and KEY_RIGHT many times to have the same effect as rotating the encoder. Key repeats are also handled for these two keys.
 
 You can find a script and an LCDd.conf I'm using on my development machine here:
 [https://github.com/terba/slimmer/tree/master/scripts](https://github.com/terba/slimmer/tree/master/scripts)
