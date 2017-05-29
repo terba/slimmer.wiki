@@ -6,7 +6,7 @@ Using the following components you can build a high quality & low-cost network a
 
 * a Raspberry PI board with a power supply and SD card
 * a DAC (sound card)
-* a standard 2004 LCD (HD44780 compatible)
+* a character LCD supported by lcdproc (for example a 2004 HD44780 compatible)
 * an incremental rotary encoder with switch
 * two momentary switches
 * and some basic electronic components (one trimpot and some resistors)
@@ -38,6 +38,15 @@ If piCorePlayer is working on the Pi, you can follow the steps below to create a
 
 1. Download the required libraries: `tce-load -w curl icu`
 
+   If You encounter the problem of missing ipv6 kernel driver, you should use your players web page to install this from the piCorePlayer repository or use the following commands:
+
+   ```bash
+   echo "http://picoreplayer.sourceforge.net/tcz_repo/" > /opt/tcemirror
+   tce-load -w ipv6-X.X.X-pcpCore
+   echo "http://repo.tinycorelinux.net/" > /opt/tcemirror
+   ```
+   Replace X.X.X with the version the error message was complaining for. After that You will be able to install the libs, so please repeat this step.
+
 1. Install the bundle: `tce-load -i lcdproc-server pikeyd slimmer`
 
 1. Configure LCDd: `sudo vi /usr/local/etc/LCDd.conf` See [my HD44780 config](https://raw.githubusercontent.com/wiki/terba/slimmer/configs/LCDd.conf).
@@ -54,31 +63,32 @@ If piCorePlayer is working on the Pi, you can follow the steps below to create a
 
 1. Add the config files to the backup list:
 
- ```bash
-cat >> /opt/.filetool.lst << EOF
-usr/local/etc/pikeyd.conf
-usr/local/etc/LCDd.conf
-usr/local/etc/slimmer.conf
-EOF
-```
+   ```bash
+   cat >> /opt/.filetool.lst << EOF
+   usr/local/etc/pikeyd.conf
+   usr/local/etc/LCDd.conf
+   usr/local/etc/slimmer.conf
+   EOF
+   ```
 1. Enable install at boot:
 
- ```bash
-cat >> /mnt/mmcblk0p2/tce/onboot.lst << EOF
-lcdproc-server.tcz
-pikeyd.tcz
-slimmer.tcz
-EOF
-```
+   ```bash
+   cat >> /mnt/mmcblk0p2/tce/onboot.lst << EOF
+   lcdproc-server.tcz
+   pikeyd.tcz
+   slimmer.tcz
+   EOF
+   ```
+
 1. Enable start at boot:
 
- ```bash
-cat >> /opt/bootlocal.sh << EOF
-/usr/local/etc/init.d/lcdproc-server start
-/usr/local/etc/init.d/pikeyd start
-/usr/local/etc/init.d/slimmer start
-EOF
-```
+   ```bash
+   cat >> /opt/bootlocal.sh << EOF
+   /usr/local/etc/init.d/lcdproc-server start
+   /usr/local/etc/init.d/pikeyd start
+   /usr/local/etc/init.d/slimmer start
+   EOF
+   ```
 1. Save the config files: `sudo filetool.sh -b`
 
 1. Reboot: `sudo reboot` Do not turn the power off without rebooting after configuration changes!
@@ -89,9 +99,9 @@ EOF
 
 With _evtest_ you can monitor the generated keyboard events:
 
-```bash
-tce-load -iwl evtest
-evtest /dev/pikeyd
-```
+   ```bash
+   tce-load -iwl evtest
+   evtest /dev/pikeyd
+   ```
 
 Slimmer watches only the following keys: KEY_BACKSPACE, KEY_LEFT, KEY_RIGHT, KEY_ENTER and KEY_SPACE.
