@@ -20,6 +20,8 @@ Using the following components you can build a high quality & low-cost network a
 
 ## Setup
 
+> If you are not familiar with the text editor **vi**, you can download **nano** with ```tce-load -w nano```. Just replace ```vi``` with ```tce-run nano``` in the following steps.
+
 Set up the piCorePlayer image on your Raspberry Pi. You can find its documentation [here](https://sites.google.com/site/picoreplayer/home/how-to-1). Use piCorePlayer **2.06 or a newer version**!
 
 It may be a good choice to resize the SD card partition using the piCorePlayer web interface before installing Slimmer.
