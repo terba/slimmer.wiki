@@ -1,0 +1,1 @@
+Just take the setup steps 2-5 from the [**Building a player**](Building-a-player) page and issue a **sudo reboot** finally.
