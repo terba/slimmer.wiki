@@ -107,3 +107,7 @@ With _evtest_ you can monitor the generated keyboard events:
    ```
 
 Slimmer watches only the following keys: KEY_BACKSPACE, KEY_LEFT, KEY_RIGHT, KEY_ENTER and KEY_SPACE.
+
+### Rotary encoder is working in reverse
+
+Just swap the key codes (KEY_LEFT, KEY_RIGHT) in pikeyd.conf.
