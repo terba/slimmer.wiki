@@ -16,5 +16,6 @@
 * Music Library browsing by artists, albums, folders, recently added albums and favorites
 * Radio plugins are also supported
 * 20x4, 20x2 and 16x2 LCDs supported
+* LCD backlight control
 
 Use the **links on the sidebar** to navigate this documentation.
