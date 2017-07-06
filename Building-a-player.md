@@ -28,7 +28,7 @@ It may be a good choice to resize the SD card partition using the piCorePlayer w
 
 If piCorePlayer is working on the Pi, you can follow the steps below to create a user interface for the player.
 
-1. Connect the LCD, the rotary encoder and the momentary switches to the pins of the Pi. You can find many good tutorials on the net on those topics. Be careful when connecting a 5V LCD!
+1. Connect the LCD, the rotary encoder and the momentary switches to the pins of the Pi. You can find many good tutorials on the net on those topics. Be careful when connecting a 5V LCD! Backlight control is available from Slimmer 2.0, so you can connect a switching component to the Pi to allow Slimmer to switch on/off the backlight of the LCD.
 
 1. Turn on the Pi and log in over ssh with the _tc_ user.
 
