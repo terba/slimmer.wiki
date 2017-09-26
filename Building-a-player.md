@@ -40,7 +40,7 @@ If piCorePlayer is working on the Pi, you can follow the steps below to create a
 
 1. Download the required libraries: `tce-load -w curl icu libftdi`
 
-   If You encounter the problem of missing ipv6 kernel driver, you should use your players web page to install this from the piCorePlayer repository or use the following commands:
+   If You encounter the problem of missing ipv6 kernel module, you should use your players web page to install this from the piCorePlayer repository or use the following commands:
 
    ```bash
    echo "http://picoreplayer.sourceforge.net/tcz_repo/" > /opt/tcemirror
