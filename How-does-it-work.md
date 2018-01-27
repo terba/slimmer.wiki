@@ -2,7 +2,7 @@ Slimmer is a hub between the following software components:
 
 ### LMS
 
-Slimmer retrieves the player's status and many other information from LMS over it's JSON RPC API (HTTP). This API is also used by Slimmer to send commands to the player.
+Slimmer retrieves the player's status and many other information from LMS over its JSON RPC API (HTTP). This API is also used by Slimmer to send commands to the player.
 
 ### LCDproc's LCDd
 
