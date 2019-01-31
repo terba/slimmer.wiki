@@ -18,7 +18,7 @@ It works flawlessly on a piCorePlayer image on a RPi A+, and there is plenty of 
 
 ### Development environment
 
-You can easily develop or test Slimmer on any kind of Linux operating system. On a desktop you can configure LCDProc's LCDd to use its **curses** driver. If you run LCDd in the foreground, you can see the emulated LCD output in the terminal window. Use 20x4 character display size, only that is supported at the moment.
+You can easily develop or test Slimmer on any kind of Linux operating system. On a desktop you can configure LCDProc's LCDd to use its **curses** driver. If you run LCDd in the foreground, you can see the emulated LCD output in the terminal window.
 
 You even do not need a player (ex. Squeezelite) installed on your development machine. You can control any of the Squeezeboxes found in your network by specifying its ID (MAC address) on the command line with the `--mac` option.
 
