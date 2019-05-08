@@ -29,6 +29,38 @@ Of course controlling with a normal keyboard is a bit frustrating. Slimmer was d
 You can find a script and an LCDd.conf I'm using on my development machine here:
 [https://github.com/terba/slimmer/tree/master/scripts](https://github.com/terba/slimmer/tree/master/scripts)
 
+### Packaging for PiCorePlayer
+
+I build Slimmer directly on PiCorePlayer. I mount my working folder over NFS to save the SD card in the Pi. I use the following shell script to set up the packaging environment when required:
+
+```shell
+#!/bin/sh
+mkdir /home/tc/work
+sudo mount -o addr=[IPADDRESSOFNFSSERVER],nolock -t nfs [NFSSERVERHOSTNAME]:/path/to/work/dir /home/tc/work || exit 1
+tce-load -i compile-essentials
+tce-load -i binutils
+tce-load -i ncurses-dev
+tce-load -i mc
+tce-load -i findutils
+tce-load -i squashfs-tools
+tce-load -i libusb-dev
+tce-load -i libusb-compat-dev
+tce-load -i cmake
+tce-load -i git
+tce-load -i icu-dev
+tce-load -i curl-dev
+tce-load -i libidn-dev
+tce-load -i libssh2-dev
+tce-load -i libgcrypt-dev
+tce-load -i libgpg-error-dev
+tce-load -i openssl-dev
+tce-load -i liblcdapi-dev
+```
+
+You have to download the packages with `tce -w` before starting the script. That way those packages will not be mounted at boot, but by the script.
+
+I use `tcz-pack` to create the Slimmer packages.
+
 ### Pikeyd
 
 I modified Pikeyd found at [https://github.com/dozencrows/pikeyd/tree/rotary](https://github.com/dozencrows/pikeyd/tree/rotary). I made some code clean up and modified the timing of the main cycle reading GPIO. It eats a bit more CPU (~1.3% on a RPi A+) than the original code, but it does not misses fast rotary encoder events (when you rotate it fast). I will publish that code too later on.
